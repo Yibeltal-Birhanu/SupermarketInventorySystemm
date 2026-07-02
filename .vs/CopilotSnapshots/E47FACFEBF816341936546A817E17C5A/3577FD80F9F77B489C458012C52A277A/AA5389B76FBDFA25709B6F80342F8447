@@ -1,0 +1,56 @@
+﻿@model IEnumerable<managementSystem.Models.Product>
+
+@{
+    Layout = "_CashierLayout";
+}
+
+<h3>Search Products</h3>
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-md-6">
+        <input type="text" name="q" value="@ViewBag.Query" class="form-control" placeholder="Search by name..." />
+    </div>
+    <div class="col-md-3">
+        <select name="categoryId" class="form-select">
+            <option value="">All categories</option>
+            @foreach (var c in (List<managementSystem.Models.Category>)ViewBag.Categories)
+            {
+                <option value="@c.CategoryId" @(ViewBag.CategoryId == c.CategoryId ? "selected" : "")>@c.Name</option>
+            }
+        </select>
+    </div>
+    <div class="col-md-3">
+        <button class="btn btn-primary w-100">Search</button>
+    </div>
+</form>
+
+<table class="table table-sm table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Name</td>
+                <td>@p.Category?.Name</td>
+                <td>@p.Price</td>
+                <td>@p.Stock</td>
+                <td>
+                    <form asp-controller="Cashier" asp-action="AddToCart" method="post" class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@p.ProductId" />
+                        <input type="hidden" name="quantity" value="1" />
+                        <button class="btn btn-success btn-sm">Add</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

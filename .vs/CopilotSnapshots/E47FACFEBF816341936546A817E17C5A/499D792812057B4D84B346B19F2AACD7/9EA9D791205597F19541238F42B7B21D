@@ -1,0 +1,147 @@
+﻿using managementSystem.Data;
+using managementSystem.Models.ViewModels;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace managementSystem.Controllers
+{
+    [Authorize(Roles = "Admin")]
+    public class AdminController : Controller
+    {
+        private readonly ApplicationDbContext _context;
+        private readonly UserManager<ApplicationUser> _userManager;
+
+        public AdminController(
+            UserManager<ApplicationUser> userManager,
+            ApplicationDbContext context)
+        {
+            _userManager = userManager;
+            _context = context;
+        }
+        //private readonly UserManager<ApplicationUser> _userManager;
+        //public AdminController(UserManager<ApplicationUser> userManager)
+        //{
+        //    _userManager = userManager;
+        //}
+        public async Task<IActionResult> Users()
+        {
+            var users = _userManager.Users.ToList();
+
+            var userList = new List<UserWithRolesViewModel>();
+
+            foreach (var user in users)
+            {
+                var roles = await _userManager.GetRolesAsync(user);
+
+                userList.Add(new UserWithRolesViewModel
+                {
+                    Id = user.Id,
+                    Email = user.Email,
+                    UserName = user.UserName,
+                    Roles = roles
+                });
+            }
+
+            return View(userList);
+        }
+        public IActionResult Index()
+        {
+            var categoryData = _context.Categories
+    .Select(c => new
+    {
+        Name = c.Name,
+        ProductCount = _context.Products.Count(p => p.CategoryId == c.CategoryId)
+    })
+    .ToList();
+
+            ViewBag.CategoryNames = categoryData.Select(x => x.Name).ToList();
+            ViewBag.CategoryCounts = categoryData.Select(x => x.ProductCount).ToList();
+            ViewBag.TotalUsers = _userManager.Users.Count();
+            ViewBag.TotalProducts = _context.Products.Count();
+            ViewBag.TotalCategories = _context.Categories.Count();
+
+            ViewBag.LowStock = _context.Products
+                .Count(p => p.Stock > 0 && p.Stock <= 5);
+
+            ViewBag.OutOfStock = _context.Products
+                .Count(p => p.Stock == 0);
+
+            ViewBag.Expired = _context.Products
+                .Count(p => p.ExpireDate < DateTime.Now);
+
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MakeAdmin(string userId)
+        {
+            var user = await _userManager.FindByIdAsync(userId);
+
+            if (user != null)
+            {
+                await _userManager.RemoveFromRoleAsync(user, "User");
+                await _userManager.AddToRoleAsync(user, "Admin");
+            }
+
+            return RedirectToAction("Users");
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MakeUser(string userId)
+        {
+            var user = await _userManager.FindByIdAsync(userId);
+
+            if (user != null)
+            {
+                await _userManager.RemoveFromRoleAsync(user, "Admin");
+                await _userManager.AddToRoleAsync(user, "User");
+            }
+
+            return RedirectToAction("Users");
+        }
+        public IActionResult LowStockProducts()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.Stock > 0 && p.Stock <= 5)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult OutOfStock()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.Stock == 0)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult ExpiredProducts()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.ExpireDate < DateTime.Now)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult ExpiringSoon()
+        {
+            var limitDate = DateTime.Now.AddDays(7);
+
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.ExpireDate >= DateTime.Now &&
+                            p.ExpireDate <= limitDate)
+                .ToList();
+
+            return View(products);
+        }
+
+    }
+}

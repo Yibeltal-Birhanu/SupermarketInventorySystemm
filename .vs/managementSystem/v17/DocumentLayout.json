@@ -1,0 +1,1161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\services\\salesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\services\\salerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\services\\salerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\services\\isalesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\services\\isalesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\services\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\services\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\sales\\sell.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\sales\\sell.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\viewmodels\\admincreateuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\viewmodels\\admincreateuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\viewmodels\\userwithrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\viewmodels\\userwithrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\viewmodels\\inventoryreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\viewmodels\\inventoryreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\viewmodels\\cashiersellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\viewmodels\\cashiersellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\models\\viewmodels\\adminedituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\models\\viewmodels\\adminedituserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\dailyreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\dailyreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\sell.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\sell.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\shared\\_cashierlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\shared\\_cashierlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\weeklyreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\weeklyreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\stock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\stock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\controllers\\cashiercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\controllers\\cashiercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\seedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\seedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\lowstockproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\lowstockproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\outofstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\outofstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\expiredproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\expiredproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\admin\\expiringsoon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\admin\\expiringsoon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\managementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\managementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260616215027_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260616215027_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260620014014_addsalestabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260620014014_addsalestabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260619231307_addproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260619231307_addproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260619215333_addcategorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260619215333_addcategorytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260620114838_redesignsalessystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260620114838_redesignsalessystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\transactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\transactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\views\\cashier\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\views\\cashier\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|c:\\users\\yibeb\\source\\repos\\managementsystem\\managementsystem\\data\\migrations\\20260620191634_addproductrowversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42DA18E5-DCBF-4F05-929B-512F737FBC8C}|managementSystem\\managementSystem.csproj|solutionrelative:managementsystem\\data\\migrations\\20260620191634_addproductrowversion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesService.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\SalesService.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Services\\SalesService.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\SalesService.cs",
+              "RelativeToolTip": "managementSystem\\Services\\SalesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T18:58:35.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Category.cs",
+              "RelativeToolTip": "managementSystem\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T21:24:28.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:48:49.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Product.cs",
+              "RelativeToolTip": "managementSystem\\Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:55:01.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\Sale.cs",
+              "RelativeToolTip": "managementSystem\\Models\\Sale.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T01:37:23.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SaleItem.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\SaleItem.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\SaleItem.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\SaleItem.cs",
+              "RelativeToolTip": "managementSystem\\Models\\SaleItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:37:07.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T21:58:16.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SaleRequest.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\SaleRequest.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Services\\SaleRequest.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\SaleRequest.cs",
+              "RelativeToolTip": "managementSystem\\Services\\SaleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:22:50.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ISalesService.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\ISalesService.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Services\\ISalesService.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\ISalesService.cs",
+              "RelativeToolTip": "managementSystem\\Services\\ISalesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T18:58:27.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\BusinessException.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Services\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Services\\BusinessException.cs",
+              "RelativeToolTip": "managementSystem\\Services\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:42:29.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T01:41:53.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswBwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:14:28.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Sell.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Sales\\Sell.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Sales\\Sell.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Sales\\Sell.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Sales\\Sell.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T01:43:02.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T14:10:13.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:16:16.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T22:29:30.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "managementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\appsettings.json",
+              "RelativeToolTip": "managementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-16T21:38:26.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T22:25:00.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\CreateUser.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\CreateUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T20:15:18.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Program.cs",
+              "RelativeToolTip": "managementSystem\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:15:24.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T11:19:45.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "managementSystem\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T21:41:33.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminCreateUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\AdminCreateUserViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ViewModels\\AdminCreateUserViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\AdminCreateUserViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ViewModels\\AdminCreateUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T20:14:44.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserWithRolesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\UserWithRolesViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ViewModels\\UserWithRolesViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\UserWithRolesViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ViewModels\\UserWithRolesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:51:36.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InventoryReportViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\InventoryReportViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ViewModels\\InventoryReportViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\InventoryReportViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ViewModels\\InventoryReportViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:11:00.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CashierSellViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\CashierSellViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ViewModels\\CashierSellViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\CashierSellViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ViewModels\\CashierSellViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:53:38.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminEditUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\AdminEditUserViewModel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Models\\ViewModels\\AdminEditUserViewModel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Models\\ViewModels\\AdminEditUserViewModel.cs",
+              "RelativeToolTip": "managementSystem\\Models\\ViewModels\\AdminEditUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T20:14:50.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwDgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T23:19:13.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DailyReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\DailyReport.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\DailyReport.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\DailyReport.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\DailyReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T21:11:34.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwKQAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T20:49:40.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Sell.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Sell.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Sell.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Sell.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Sell.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T11:55:33.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WeeklyReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\WeeklyReport.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\WeeklyReport.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\WeeklyReport.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\WeeklyReport.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T21:11:45.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T00:43:48.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_CashierLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_CashierLayout.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Shared\\_CashierLayout.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_CashierLayout.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Shared\\_CashierLayout.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T14:55:06.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Receipt.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Receipt.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Receipt.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Receipt.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Receipt.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T19:32:58.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\EditUser.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\EditUser.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\EditUser.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\EditUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T20:15:25.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T19:51:23.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20260620191634_AddProductRowVersion.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620191634_AddProductRowVersion.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260620191634_AddProductRowVersion.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620191634_AddProductRowVersion.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260620191634_AddProductRowVersion.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:16:34.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T14:59:17.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ExternalLogin.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T20:03:01.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Search.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Search.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Search.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Search.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAIBJwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T19:43:25.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Transactions.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Transactions.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Transactions.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Transactions.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Transactions.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T19:32:53.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAowHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T13:11:00.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Stock.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Stock.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Stock.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Stock.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Stock.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T12:36:59.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Products.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Cashier\\Products.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Cashier\\Products.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Cashier\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T12:34:15.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20260620114838_RedesignSalesSystem.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620114838_RedesignSalesSystem.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260620114838_RedesignSalesSystem.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620114838_RedesignSalesSystem.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260620114838_RedesignSalesSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:48:38.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CashierController.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\CashierController.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Controllers\\CashierController.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Controllers\\CashierController.cs",
+              "RelativeToolTip": "managementSystem\\Controllers\\CashierController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAIBJwAgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:18:50.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SeedRoles.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\SeedRoles.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\SeedRoles.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\SeedRoles.cs",
+              "RelativeToolTip": "managementSystem\\Data\\SeedRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:00:29.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260620114532_RedesignSalesSystem.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260620114532_RedesignSalesSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:45:32.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_UserLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Shared\\_UserLayout.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Shared\\_UserLayout.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T11:13:11.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "managementSystem\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T13:58:44.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAG4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T20:57:42.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAMBUwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T13:50:58.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T15:06:30.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LowStockProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\LowStockProducts.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\LowStockProducts.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\LowStockProducts.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\LowStockProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T00:07:09.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20260620014014_AddSalesTabel.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620014014_AddSalesTabel.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260620014014_AddSalesTabel.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260620014014_AddSalesTabel.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260620014014_AddSalesTabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T01:40:15.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T22:03:07.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T22:36:37.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T23:25:33.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T23:32:11.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T23:30:32.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ExpiringSoon.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\ExpiringSoon.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\ExpiringSoon.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\ExpiringSoon.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\ExpiringSoon.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T00:31:14.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "OutOfStock.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\OutOfStock.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\OutOfStock.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\OutOfStock.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\OutOfStock.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T00:08:30.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ExpiredProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\ExpiredProducts.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Views\\Admin\\ExpiredProducts.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Views\\Admin\\ExpiredProducts.cshtml",
+              "RelativeToolTip": "managementSystem\\Views\\Admin\\ExpiredProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T00:30:10.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20260619230556_AddProductsTable.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260619230556_AddProductsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:05:56.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20260619231307_AddProductsTable.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619231307_AddProductsTable.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260619231307_AddProductsTable.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619231307_AddProductsTable.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260619231307_AddProductsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T23:13:07.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-17T12:58:07.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "20260619215333_AddCategoryTable.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619215333_AddCategoryTable.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260619215333_AddCategoryTable.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260619215333_AddCategoryTable.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260619215333_AddCategoryTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T21:53:33.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "managementSystem\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "managementSystem\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-18T16:27:53.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20260616215027_initial.cs",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260616215027_initial.cs",
+              "RelativeDocumentMoniker": "managementSystem\\Data\\Migrations\\20260616215027_initial.cs",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\Data\\Migrations\\20260616215027_initial.cs",
+              "RelativeToolTip": "managementSystem\\Data\\Migrations\\20260616215027_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T21:50:28.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "managementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\managementSystem.csproj",
+              "RelativeDocumentMoniker": "managementSystem\\managementSystem.csproj",
+              "ToolTip": "C:\\Users\\yibeb\\source\\repos\\managementSystem\\managementSystem\\managementSystem.csproj",
+              "RelativeToolTip": "managementSystem\\managementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T21:41:45.5Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

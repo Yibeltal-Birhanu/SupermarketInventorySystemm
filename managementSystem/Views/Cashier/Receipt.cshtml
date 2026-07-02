@@ -1,0 +1,41 @@
+@model managementSystem.Models.Sale
+
+@{
+    Layout = "_CashierLayout";
+}
+
+<div class="card p-3">
+    <h4>Receipt - @Model.InvoiceNumber</h4>
+    <div>Sale Date: @Model.SaleDate.ToString("g")</div>
+    <div>Cashier: @Model.CashierId</div>
+
+    <hr />
+
+    <table class="table table-sm">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Qty</th>
+                <th>Unit</th>
+                <th>Line Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.SaleItems)
+            {
+                <tr>
+                    <td>@item.Product?.Name</td>
+                    <td>@item.Quantity</td>
+                    <td>@item.UnitPrice</td>
+                    <td>@item.LineTotal</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <hr />
+    <h5 class="text-end">Total: @Model.TotalAmount</h5>
+
+    <a class="btn btn-secondary" href="/Cashier/Transactions">Back</a>
+    <button class="btn btn-primary" onclick="window.print()">Print</button>
+</div>

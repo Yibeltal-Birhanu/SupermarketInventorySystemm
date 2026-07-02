@@ -1,0 +1,126 @@
+﻿@model managementSystem.Models.ViewModels.CashierSellViewModel
+
+@{
+    Layout = "_CashierLayout";
+}
+<h2>🛒 Cashier POS System</h2>
+
+@* messages *@
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+}
+
+<hr />
+
+<div class="row">
+
+    <!-- ================= PRODUCTS ================= -->
+    <div class="col-md-7">
+
+        <h4>Products</h4>
+
+        <table class="table table-bordered table-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model.Products)
+                {
+                    <tr>
+                        <td>@item.Name</td>
+                        <td>@item.Price</td>
+                        <td>@item.Stock</td>
+                        <td>
+                            <form asp-action="AddToCart" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="productId" value="@item.ProductId" />
+                                <input type="hidden" name="quantity" value="1" />
+                                <button class="btn btn-success btn-sm" style="font-size:15px; width:100px"> Add </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- ================= CART ================= -->
+    <div class="col-md-5">
+
+        <h4>🧾 Cart</h4>
+
+        <table class="table table-striped table-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Product</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                    <th></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Cart != null && Model.Cart.Count > 0)
+                {
+                    foreach (var item in Model.Cart)
+                    {
+                        <tr>
+                            <td>@item.ProductName</td>
+                            <td>
+                                <form asp-action="UpdateCart" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                    <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control form-control-sm d-inline w-50" />
+                                    <button class="btn btn-sm btn-secondary">Update</button>
+                                </form>
+                            </td>
+                            <td>@item.Price</td>
+                            <td>@item.Total</td>
+                            <td>
+                                <form asp-action="RemoveFromCart" method="post" class="d-inline">
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                    <button class="btn btn-danger btn-sm">Remove</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" class="text-center text-muted">
+                            Cart is empty
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <hr />
+
+        <h4 class="text-end">
+            Total: <span class="text-success">@Model.TotalAmount</span>
+        </h4>
+
+        <form asp-action="Checkout" method="post">
+            @Html.AntiForgeryToken()
+            <button class="btn btn-primary w-100">💳 Checkout</button>
+        </form>
+
+    </div>
+
+</div>

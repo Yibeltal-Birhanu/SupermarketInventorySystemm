@@ -1,0 +1,94 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model List<managementSystem.Models.Product>
+
+<div class="container mt-4">
+
+    <h2>📦 Products</h2>
+
+    <a class="btn btn-primary mb-3" href="/Products/Create">+ Add Product</a>
+
+    <form method="get" class="row mb-3">
+
+        <!-- SEARCH -->
+        <div class="col-md-4">
+            <input type="text"
+                   name="search"
+                   value="@ViewBag.Search"
+                   class="form-control"
+                   placeholder="Search product..." />
+        </div>
+
+        <!-- CATEGORY FILTER -->
+        <div class="col-md-4">
+            <select name="categoryId" class="form-control">
+                <option value="">All Categories</option>
+
+                @foreach (var cat in ViewBag.Categories)
+                {
+                    <option value="@cat.CategoryId"
+                            selected="@(ViewBag.CategoryId == cat.CategoryId)">
+                        @cat.Name
+                    </option>
+                }
+            </select>
+        </div>
+
+        <!-- BUTTON -->
+        <div class="col-md-4">
+            <button class="btn btn-primary w-100">
+                🔍 Filter
+            </button>
+        </div>
+
+    </form>
+
+    <table class="table table-hover table-bordered align-middle">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Expire Date</th>
+                <th>Category</th>
+                <th style="width:180px;">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Price</td>
+                    <td>
+                        @if (item.Stock == 0)
+                        {
+                            <span class="badge bg-danger">Out of Stock</span>
+                        }
+                        else if (item.Stock <= 5)
+                        {
+                            <span class="badge bg-warning text-dark">Low Stock (@item.Stock)</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-success">In Stock (@item.Stock)</span>
+                        }
+                    </td>
+                    <td>@item.ExpireDate.ToShortDateString()</td>
+                    <td>@item.Category?.Name</td>
+
+                    <td>
+                        <a class="btn btn-sm btn-warning" href="/Products/Edit/@item.ProductId">Edit</a>
+                        <a class="btn btn-sm btn-danger" href="/Products/Delete/@item.ProductId">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+
+</div>

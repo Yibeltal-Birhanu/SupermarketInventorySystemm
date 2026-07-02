@@ -1,0 +1,35 @@
+@model IEnumerable<managementSystem.Models.Sale>
+
+@{
+    Layout = "_CashierLayout";
+}
+
+<h3>Transactions</h3>
+
+<table class="table table-sm table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Invoice</th>
+            <th>Date</th>
+            <th>Cashier</th>
+            <th>Items</th>
+            <th>Total</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.InvoiceNumber</td>
+                <td>@s.SaleDate.ToString("g")</td>
+                <td>@s.CashierId</td>
+                <td>@s.SaleItems.Sum(i => i.Quantity)</td>
+                <td>@s.TotalAmount</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-primary" href="/Cashier/Receipt?id=@s.SaleId">View</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

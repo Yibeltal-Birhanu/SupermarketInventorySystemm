@@ -1,0 +1,52 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model managementSystem.Models.Product
+
+<div class="container mt-4">
+
+    <h2>➕ Create Product</h2>
+
+    <form asp-action="Create" method="post">
+
+        <div class="mb-2">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+
+        <div class="mb-2">
+            <label>Price</label>
+            <input asp-for="Price" class="form-control" />
+        </div>
+
+        <div class="mb-2">
+            <label>Stock</label>
+            <input asp-for="Stock" class="form-control" />
+        </div>
+
+        <div class="mb-2">
+            <label>Expire Date</label>
+            <input asp-for="ExpireDate" type="date" class="form-control" />
+        </div>
+
+        <div class="mb-2">
+            <label>Category</label>
+
+            <select asp-for="CategoryId" class="form-control">
+                <option value="">-- Select Category --</option>
+
+                @foreach (var cat in ViewBag.Categories)
+                {
+                    <option value="@cat.CategoryId">@cat.Name</option>
+                }
+            </select>
+
+        </div>
+
+        <button class="btn btn-success">Save</button>
+        <a href="/Products" class="btn btn-secondary">Cancel</a>
+
+    </form>
+
+</div>

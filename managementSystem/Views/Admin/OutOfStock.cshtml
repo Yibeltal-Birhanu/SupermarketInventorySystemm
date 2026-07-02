@@ -1,0 +1,32 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model List<managementSystem.Models.Product>
+
+<div class="container mt-4">
+
+    <h2>⛔ Out of Stock Products</h2>
+
+    <table class="table table-bordered">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr class="table-danger">
+                    <td>@item.Name</td>
+                    <td>@item.Category?.Name</td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+
+</div>

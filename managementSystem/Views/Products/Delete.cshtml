@@ -1,0 +1,39 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+@model managementSystem.Models.Product
+
+<div class="container mt-4">
+
+    <div class="card border-danger shadow">
+
+        <div class="card-header bg-danger text-white">
+            ⚠ Delete Product
+        </div>
+
+        <div class="card-body">
+
+            <h4>Are you sure you want to delete this product?</h4>
+
+            <p><strong>Name:</strong> @Model.Name</p>
+            <p><strong>Price:</strong> @Model.Price</p>
+            <p><strong>Stock:</strong> @Model.Stock</p>
+            <p><strong>Category:</strong> @Model.Category?.Name</p>
+
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="ProductId" />
+
+                <button type="submit" class="btn btn-danger">
+                    Yes, Delete
+                </button>
+
+                <a href="/Products" class="btn btn-secondary">
+                    Cancel
+                </a>
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

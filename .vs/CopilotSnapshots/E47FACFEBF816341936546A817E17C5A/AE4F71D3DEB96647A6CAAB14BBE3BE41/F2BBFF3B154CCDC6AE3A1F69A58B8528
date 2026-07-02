@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Cashier Panel</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="d-flex">
+
+        <!-- ================= SIDEBAR ================= -->
+        <div style="width:240px; height:100vh; background:#0f172a; color:white; padding:15px;">
+
+            <h4 class="text-white">🧾 Cashier Panel</h4>
+
+            <hr style="background:white;" />
+
+            <!-- POS -->
+            <a href="/Cashier/Sell" class="btn btn-success w-100 mb-2">
+                🛒 Sell POS
+            </a>
+
+            <!-- SEARCH -->
+            <a href="/Cashier/Search" class="btn btn-primary w-100 mb-2">
+                🔍 Search Products
+            </a>
+
+            <!-- STOCK VIEW -->
+            <a href="/Cashier/Stock" class="btn btn-warning w-100 mb-2">
+                📦 View Stock
+            </a>
+
+            <hr />
+
+            <!-- LOGOUT (POST) -->
+            <form asp-area="Identity" asp-page="/Account/Logout" method="post">
+                <input type="hidden" name="returnUrl" value="/Identity/Account/Login" />
+                <button type="submit" class="btn btn-danger w-100">🚪 Logout</button>
+            </form>
+
+        </div>
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <div class="flex-grow-1 p-3">
+
+            @RenderBody()
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+﻿@model List<managementSystem.Models.Product>
+
+@{
+    Layout = "_CashierLayout";
+}
+
+<div class="container mt-4">
+
+    <h2>📦 Stock View (Read Only)</h2>
+
+    <p class="text-muted">
+        Cashier can only view stock, not edit
+    </p>
+
+    <table class="table table-striped table-bordered mt-3">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Price</td>
+                    <td>
+                        @if (item.Stock > 5)
+                        {
+                            <span class="text-success">@item.Stock</span>
+                        }
+                        else
+                        {
+                            <span class="text-danger">@item.Stock (Low)</span>
+                        }
+                    </td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

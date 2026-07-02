@@ -1,0 +1,32 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+
+    <h2> Sell Product</h2>
+
+    <form method="post">
+
+        <div class="mb-3">
+            <label>Product</label>
+            <select name="productId" class="form-control">
+                @foreach (var p in ViewBag.Products)
+                {
+                    <option value="@p.ProductId">
+                        @p.Name (Stock: @p.Stock)
+                    </option>
+                }
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label>Quantity</label>
+            <input type="number" name="quantity" class="form-control" required />
+        </div>
+
+        <button class="btn btn-success">Sell</button>
+
+    </form>
+
+</div>

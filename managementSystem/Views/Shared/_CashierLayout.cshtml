@@ -1,0 +1,63 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cashier - Management System</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+        body { background: #f4f6f9; }
+        .cashier-sidebar { width: 250px; height: 100vh; position: fixed; background: #0b1220; color: #e6edf3; padding: 20px; }
+        .cashier-sidebar a { color: #e6edf3; display:block; padding:10px; border-radius:6px; text-decoration:none; }
+        .cashier-sidebar a:hover { background:#0d6efd; color:white; }
+        .cashier-main { margin-left: 270px; padding: 20px; }
+        .cashier-topbar { height:64px; background: white; border-bottom:1px solid #e9ecef; display:flex; align-items:center; padding:0 20px; margin-bottom:20px; }
+        .brand { font-weight:700; color:#0d6efd; }
+    </style>
+</head>
+
+<body>
+
+    <div class="cashier-sidebar">
+        <div class="mb-4">
+            <div class="d-flex align-items-center gap-2">
+                <div class="fs-4 brand">POS</div>
+                <small class="fs-4 brand">Cashier Panel </small>
+            </div>
+        </div>
+
+        <a href="/Cashier/Sell"><i class="bi bi-cart4"></i> &nbsp; Sell</a>
+        <a href="/Cashier/Search"><i class="bi bi-search"></i> &nbsp; Search Products</a>
+        <a href="/Cashier/Stock"><i class="bi bi-box-seam"></i> &nbsp; Stock</a>
+
+        <hr class="text-secondary" />
+
+
+    </div>
+
+    <div class="cashier-main">
+        <div class="cashier-topbar shadow-sm rounded">
+            <div class="d-flex align-items-center">
+                <div class="me-3"><a href="/" class="text-decoration-none brand">Management System</a></div>
+            </div>
+            <div class="ms-auto d-flex align-items-center">
+                <div class="me-3 text-muted">@User.Identity?.Name</div>
+                <form asp-area="Identity" asp-page="/Account/Logout" method="post" class="m-0">
+                    <input type="hidden" name="returnUrl" value="/Identity/Account/Login" />
+                    <button type="submit" class="btn btn-outline-danger btn-sm">Logout</button>
+                </form>
+            </div>
+        </div>
+
+        @RenderBody()
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

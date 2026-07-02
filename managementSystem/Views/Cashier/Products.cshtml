@@ -1,0 +1,35 @@
+﻿@model List<managementSystem.Models.Product>
+@{
+    Layout = "_CashierLayout";
+}
+
+<div class="container mt-4">
+
+    <h2>📦 Products (Cashier View)</h2>
+
+    <table class="table table-bordered mt-3">
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Price</td>
+                    <td>@item.Stock</td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

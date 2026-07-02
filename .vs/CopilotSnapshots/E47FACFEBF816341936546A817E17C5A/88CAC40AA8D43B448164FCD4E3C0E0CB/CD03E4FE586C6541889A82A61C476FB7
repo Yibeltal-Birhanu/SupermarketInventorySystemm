@@ -1,0 +1,65 @@
+﻿using managementSystem.Data;
+using managementSystem.Models;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace managementSystem.Controllers
+{
+    public class SalesController : Controller
+    {
+        private readonly ApplicationDbContext _context;
+
+        public SalesController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        // SELL PAGE
+        public IActionResult Sell()
+        {
+            ViewBag.Products = _context.Products.ToList();
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Sell(int productId, int quantity)
+        {
+            var product = _context.Products.Find(productId);
+
+            if (product == null || product.Stock < quantity)
+            {
+                ModelState.AddModelError("", "Not enough stock!");
+                ViewBag.Products = _context.Products.ToList();
+                return View();
+            }
+
+            // reduce stock
+            product.Stock -= quantity;
+
+            // create sale (NEW STRUCTURE)
+            var sale = new Sale
+            {
+                InvoiceNumber = Guid.NewGuid().ToString().Substring(0, 8),
+                CashierId = "TEMP", // we will fix later with logged-in user
+                SaleDate = DateTime.Now,
+                TotalAmount = product.Price * quantity
+            };
+
+            // create sale item
+            var saleItem = new SaleItem
+            {
+                ProductId = productId,
+                Quantity = quantity,
+                UnitPrice = product.Price,
+                LineTotal = product.Price * quantity
+            };
+
+            sale.SaleItems.Add(saleItem);
+
+            _context.Sales.Add(sale);
+            _context.SaveChanges();
+
+            return RedirectToAction("Sell");
+        }
+    }
+}

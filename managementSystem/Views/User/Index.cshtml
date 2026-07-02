@@ -1,0 +1,41 @@
+﻿@{
+    Layout = "~/Views/Shared/_UserLayout.cshtml";
+}
+
+<div class="container-fluid">
+
+    <h2 class="mb-4">
+        🛒 Cashier Panel
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-cart-check display-3 text-success"></i>
+
+                    <h4 class="mt-3">Sell Products</h4>
+
+                    <p>Search products and complete customer sales.</p>
+
+                    <a asp-controller="Cashier"
+                       asp-action="Sell"
+                       class="btn btn-success">
+
+                        Open
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

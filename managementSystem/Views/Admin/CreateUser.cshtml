@@ -1,0 +1,35 @@
+@model managementSystem.Models.ViewModels.AdminCreateUserViewModel
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2>Create User</h2>
+
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input asp-for="Password" class="form-control" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Roles</label>
+            <select asp-for="SelectedRoles" asp-items="@(new Microsoft.AspNetCore.Mvc.Rendering.SelectList(Model.Roles))" multiple class="form-select"></select>
+        </div>
+
+        <div>
+            <button class="btn btn-primary">Create</button>
+            <a asp-action="Users" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>

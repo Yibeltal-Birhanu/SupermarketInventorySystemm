@@ -1,0 +1,86 @@
+@model managementSystem.Models.ViewModels.InventoryReportViewModel
+
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center">
+        <h2>Weekly Inventory Report - @ViewBag.WeekStart.ToString("d") to @ViewBag.WeekEnd.ToString("d")</h2>
+        <div>
+            <a asp-action="WeeklyReport" asp-route-startDate="@ViewBag.WeekStart.ToString("yyyy-MM-dd")" class="btn btn-outline-secondary">Refresh</a>
+            <a asp-action="WeeklyReport" asp-route-startDate="@ViewBag.WeekStart.ToString("yyyy-MM-dd")" asp-route-export="true" class="btn btn-outline-primary">Export CSV</a>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-4">
+            <div class="card p-3 mb-3">
+                <h6>Total products</h6>
+                <h3>@Model.TotalProducts</h3>
+            </div>
+            <div class="card p-3 mb-3">
+                <h6>Total categories</h6>
+                <h3>@Model.TotalCategories</h3>
+            </div>
+            <div class="card p-3 mb-3">
+                <h6>Total stock value (Birr)</h6>
+                <h3>@(Model.TotalStockValue.ToString("N2") + " Br")</h3>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <div class="card p-3 mb-3">
+                <h5>Sales summary (week)</h5>
+                <div class="d-flex gap-4">
+                    <div>
+                        <div class="text-muted">Items sold</div>
+                        <h4>@Model.SalesCount</h4>
+                    </div>
+                    <div>
+                        <div class="text-muted">Revenue</div>
+                        <h4>@(Model.SalesRevenue.ToString("N2") + " Br")</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card p-3 mb-3">
+                <h5>Top products (week)</h5>
+                <table class="table table-sm">
+                    <thead class="table-dark"><tr><th>Product</th><th>Sold</th><th>Revenue (Br)</th><th>Stock</th><th>Stock Value (Br)</th></tr></thead>
+                    <tbody>
+                        @foreach (var p in Model.TopProducts)
+                        {
+                            <tr>
+                                <td>@p.Name</td>
+                                <td>@p.QuantitySold</td>
+                                <td>@(p.Revenue.ToString("N2") + " Br")</td>
+                                <td>@p.Stock</td>
+                                <td>@(p.StockValue.ToString("N2") + " Br")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card p-3 mb-3">
+                <h5>All products (week)</h5>
+                <table class="table table-sm">
+                    <thead class="table-dark"><tr><th>Product</th><th>Stock</th><th>Price (Br)</th><th>Sold</th><th>Revenue (Br)</th><th>Stock Value (Br)</th></tr></thead>
+                    <tbody>
+                        @foreach (var p in Model.AllProducts)
+                        {
+                            <tr>
+                                <td>@p.Name</td>
+                                <td>@p.Stock</td>
+                                <td>@(p.Price.ToString("N2") + " Br")</td>
+                                <td>@p.QuantitySold</td>
+                                <td>@(p.Revenue.ToString("N2") + " Br")</td>
+                                <td>@(p.StockValue.ToString("N2") + " Br")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

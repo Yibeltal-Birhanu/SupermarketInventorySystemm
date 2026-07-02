@@ -1,0 +1,252 @@
+﻿using managementSystem.Data;
+using managementSystem.Models.ViewModels;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace managementSystem.Controllers
+{
+    [Authorize(Roles = "Admin")]
+    public class AdminController : Controller
+    {
+        private readonly ApplicationDbContext _context;
+        private readonly UserManager<ApplicationUser> _userManager;
+
+        public AdminController(
+            UserManager<ApplicationUser> userManager,
+            ApplicationDbContext context)
+        {
+            _userManager = userManager;
+            _context = context;
+        }
+
+        // ---------- User management for Admin ----------
+        [HttpGet]
+        public IActionResult CreateUser()
+        {
+            var roles = _context.Roles.Select(r => r.Name).ToList();
+            var model = new managementSystem.Models.ViewModels.AdminCreateUserViewModel
+            {
+                Roles = roles
+            };
+            return View(model);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> CreateUser(managementSystem.Models.ViewModels.AdminCreateUserViewModel model)
+        {
+            if (!ModelState.IsValid) {
+                model.Roles = _context.Roles.Select(r => r.Name).ToList();
+                return View(model);
+            }
+
+            var user = new ApplicationUser { UserName = model.Email, Email = model.Email, EmailConfirmed = true };
+            var result = await _userManager.CreateAsync(user, model.Password);
+            if (result.Succeeded)
+            {
+                if (model.SelectedRoles != null && model.SelectedRoles.Count > 0)
+                {
+                    await _userManager.AddToRolesAsync(user, model.SelectedRoles);
+                }
+                return RedirectToAction(nameof(Users));
+            }
+
+            foreach (var e in result.Errors) ModelState.AddModelError(string.Empty, e.Description);
+            model.Roles = _context.Roles.Select(r => r.Name).ToList();
+            return View(model);
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> EditUser(string id)
+        {
+            var user = await _userManager.FindByIdAsync(id);
+            if (user == null) return NotFound();
+
+            var allRoles = _context.Roles.Select(r => r.Name).ToList();
+            var userRoles = (await _userManager.GetRolesAsync(user)).ToList();
+
+            var model = new managementSystem.Models.ViewModels.AdminEditUserViewModel
+            {
+                Id = user.Id,
+                Email = user.Email ?? string.Empty,
+                Roles = allRoles,
+                SelectedRoles = userRoles
+            };
+
+            return View(model);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> EditUser(managementSystem.Models.ViewModels.AdminEditUserViewModel model)
+        {
+            if (!ModelState.IsValid)
+            {
+                model.Roles = _context.Roles.Select(r => r.Name).ToList();
+                return View(model);
+            }
+
+            var user = await _userManager.FindByIdAsync(model.Id);
+            if (user == null) return NotFound();
+
+            user.Email = model.Email;
+            user.UserName = model.Email;
+
+            var updateResult = await _userManager.UpdateAsync(user);
+            if (!updateResult.Succeeded)
+            {
+                foreach (var e in updateResult.Errors) ModelState.AddModelError(string.Empty, e.Description);
+                model.Roles = _context.Roles.Select(r => r.Name).ToList();
+                return View(model);
+            }
+
+            // update roles
+            var currentRoles = await _userManager.GetRolesAsync(user);
+            var rolesToAdd = model.SelectedRoles.Except(currentRoles).ToList();
+            var rolesToRemove = currentRoles.Except(model.SelectedRoles).ToList();
+
+            if (rolesToRemove.Any()) await _userManager.RemoveFromRolesAsync(user, rolesToRemove);
+            if (rolesToAdd.Any()) await _userManager.AddToRolesAsync(user, rolesToAdd);
+
+            // update password if provided
+            if (!string.IsNullOrEmpty(model.NewPassword))
+            {
+                var token = await _userManager.GeneratePasswordResetTokenAsync(user);
+                var pwResult = await _userManager.ResetPasswordAsync(user, token, model.NewPassword);
+                if (!pwResult.Succeeded)
+                {
+                    foreach (var e in pwResult.Errors) ModelState.AddModelError(string.Empty, e.Description);
+                    model.Roles = _context.Roles.Select(r => r.Name).ToList();
+                    return View(model);
+                }
+            }
+
+            return RedirectToAction(nameof(Users));
+        }
+        //private readonly UserManager<ApplicationUser> _userManager;
+        //public AdminController(UserManager<ApplicationUser> userManager)
+        //{
+        //    _userManager = userManager;
+        //}
+        public async Task<IActionResult> Users()
+        {
+            var users = _userManager.Users.ToList();
+
+            var userList = new List<UserWithRolesViewModel>();
+
+            foreach (var user in users)
+            {
+                var roles = await _userManager.GetRolesAsync(user);
+
+                userList.Add(new UserWithRolesViewModel
+                {
+                    Id = user.Id,
+                    Email = user.Email,
+                    UserName = user.UserName,
+                    Roles = roles
+                });
+            }
+
+            return View(userList);
+        }
+        public IActionResult Index()
+        {
+            var categoryData = _context.Categories
+    .Select(c => new
+    {
+        Name = c.Name,
+        ProductCount = _context.Products.Count(p => p.CategoryId == c.CategoryId)
+    })
+    .ToList();
+
+            ViewBag.CategoryNames = categoryData.Select(x => x.Name).ToList();
+            ViewBag.CategoryCounts = categoryData.Select(x => x.ProductCount).ToList();
+            ViewBag.TotalUsers = _userManager.Users.Count();
+            ViewBag.TotalProducts = _context.Products.Count();
+            ViewBag.TotalCategories = _context.Categories.Count();
+
+            ViewBag.LowStock = _context.Products
+                .Count(p => p.Stock > 0 && p.Stock <= 5);
+
+            ViewBag.OutOfStock = _context.Products
+                .Count(p => p.Stock == 0);
+
+            ViewBag.Expired = _context.Products
+                .Count(p => p.ExpireDate < DateTime.Now);
+
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MakeAdmin(string userId)
+        {
+            var user = await _userManager.FindByIdAsync(userId);
+
+            if (user != null)
+            {
+                await _userManager.RemoveFromRoleAsync(user, "User");
+                await _userManager.AddToRoleAsync(user, "Admin");
+            }
+
+            return RedirectToAction("Users");
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MakeUser(string userId)
+        {
+            var user = await _userManager.FindByIdAsync(userId);
+
+            if (user != null)
+            {
+                await _userManager.RemoveFromRoleAsync(user, "Admin");
+                await _userManager.AddToRoleAsync(user, "User");
+            }
+
+            return RedirectToAction("Users");
+        }
+        public IActionResult LowStockProducts()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.Stock > 0 && p.Stock <= 5)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult OutOfStock()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.Stock == 0)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult ExpiredProducts()
+        {
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.ExpireDate < DateTime.Now)
+                .ToList();
+
+            return View(products);
+        }
+        public IActionResult ExpiringSoon()
+        {
+            var limitDate = DateTime.Now.AddDays(7);
+
+            var products = _context.Products
+                .Include(p => p.Category)
+                .Where(p => p.ExpireDate >= DateTime.Now &&
+                            p.ExpireDate <= limitDate)
+                .ToList();
+
+            return View(products);
+        }
+
+    }
+}

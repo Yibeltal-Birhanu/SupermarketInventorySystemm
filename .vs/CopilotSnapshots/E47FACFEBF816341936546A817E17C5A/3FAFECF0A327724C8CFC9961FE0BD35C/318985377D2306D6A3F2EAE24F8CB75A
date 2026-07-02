@@ -1,0 +1,113 @@
+﻿@page
+@model LoginModel
+
+@{
+    ViewData["Title"] = "Log in";
+}
+
+<div class="d-flex justify-content-center align-items-center" style="min-height:70vh;">
+    <div class="card shadow-sm" style="width:900px;">
+        <div class="row g-0">
+            <div class="col-md-5" style="background:linear-gradient(135deg,#0f172a,#1f2937); color:white;">
+                <div class="p-4 text-center">
+                    <img src="/images/logo.png" alt="Logo" style="max-width:120px;" class="mb-3" />
+                    <h3 class="mb-1">Management System</h3>
+                    <p class="text-white-50">Secure cashier & inventory ERP</p>
+
+                    <div class="mt-4 text-start">
+                        <p><strong>Features</strong></p>
+                        <ul class="ps-3">
+                            <li>Fast POS</li>
+                            <li>Real-time stock</li>
+                            <li>Sales & receipts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-7">
+                <div class="p-4">
+                    <h4 class="mb-3">Welcome back</h4>
+                    <p class="text-muted">Sign in to continue to your dashboard</p>
+
+                    <form method="post" class="needs-validation" novalidate>
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-2" role="alert"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Input.Email" class="form-label">Email</label>
+                            <input asp-for="Input.Email" class="form-control form-control-lg" autocomplete="username" placeholder="name@example.com" />
+                            <span asp-validation-for="Input.Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Input.Password" class="form-label">Password</label>
+                            <input asp-for="Input.Password" class="form-control form-control-lg" autocomplete="current-password" placeholder="Password" />
+                            <span asp-validation-for="Input.Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" asp-for="Input.RememberMe" />
+                                <label class="form-check-label" asp-for="Input.RememberMe">Remember me</label>
+                            </div>
+                            <div>
+                                <a asp-page="./ForgotPassword">Forgot password?</a>
+                            </div>
+                        </div>
+
+                        <div class="d-grid mb-3">
+                            <button type="submit" class="btn btn-primary btn-lg">Sign in</button>
+                        </div>
+
+                        <div class="text-center mb-3 text-muted">or continue with</div>
+
+                        <div class="d-flex gap-2 mb-3">
+                            @if ((Model.ExternalLogins?.Count ?? 0) == 0)
+                            {
+                                <div class="text-muted">No external providers configured</div>
+                            }
+                            else
+                            {
+                                <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+                                    <div class="d-flex gap-2">
+                                        @foreach (var provider in Model.ExternalLogins!)
+                                        {
+                                            <button type="submit" class="btn btn-outline-secondary" name="provider" value="@provider.Name" title="Log in using your @provider.DisplayName account">
+                                                @provider.DisplayName
+                                            </button>
+                                        }
+                                    </div>
+                                </form>
+                            }
+                        </div>
+
+                        <div class="text-center">
+                            <span class="text-muted">Don't have an account?</span>
+                            <a asp-page="./Register" asp-route-returnUrl="@Model.ReturnUrl">Create one</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // simple bootstrap client-side form validation
+        (function () {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.prototype.slice.call(forms)
+                .forEach(function (form) {
+                    form.addEventListener('submit', function (event) {
+                        if (!form.checkValidity()) {
+                            event.preventDefault()
+                            event.stopPropagation()
+                        }
+                        form.classList.add('was-validated')
+                    }, false)
+                })
+        })()
+    </script>
+}

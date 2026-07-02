@@ -1,0 +1,49 @@
+﻿using managementSystem.Data;
+using managementSystem.Models;
+using managementSystem.Services;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace managementSystem.Controllers
+{
+    public class SalesController : Controller
+    {
+        private readonly ISalesService _salesService;
+        private readonly ApplicationDbContext _context; // used for view data
+
+        public SalesController(ISalesService salesService, ApplicationDbContext context)
+        {
+            _salesService = salesService;
+            _context = context;
+        }
+
+        // SELL PAGE
+        public IActionResult Sell()
+        {
+            ViewBag.Products = _context.Products.ToList();
+            return View();
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Sell(int productId, int quantity)
+        {
+            try
+            {
+                // TODO: replace "TEMP" with actual logged-in user id
+                await _salesService.ProcessSaleAsync(productId, quantity, "TEMP");
+                return RedirectToAction("Sell");
+            }
+            catch (InvalidOperationException ex)
+            {
+                ModelState.AddModelError("", ex.Message);
+            }
+            catch (Exception ex)
+            {
+                ModelState.AddModelError("", "An unexpected error occurred while processing the sale.");
+            }
+
+            ViewBag.Products = _context.Products.ToList();
+            return View();
+        }
+    }
+}

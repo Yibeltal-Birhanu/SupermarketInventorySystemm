@@ -1,0 +1,172 @@
+﻿@model managementSystem.Models.ViewModels.CashierSellViewModel
+
+@{
+    Layout = "_CashierLayout";
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h3 class="mb-0">Point of Sale</h3>
+            <small class="text-muted">Quick sales and cashier operations</small>
+        </div>
+        <div>
+            
+            <form asp-area="Identity" asp-page="/Account/Logout" method="post" class="d-inline">
+                <input type="hidden" name="returnUrl" value="/Identity/Account/Login" />
+               
+            </form>
+        </div>
+    </div>
+
+    @* messages *@
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+    }
+
+    <div class="row g-3">
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="card-title mb-0">Products</h5>
+                        <div class="d-flex gap-2">
+                            <a href="/Cashier/Search" class="btn btn-outline-primary btn-sm">Search</a>
+                            <a href="/Cashier/Stock" class="btn btn-outline-warning btn-sm">Stock</a>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle">
+                            <thead class="table-secondary">
+                                <tr>
+                                    <th style="width:40%">Product</th>
+                                    <th style="width:15%">Price (Br)</th>
+                                    <th style="width:15%">Stock</th>
+                                    <th style="width:30%">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Products)
+                                {
+                                    <tr>
+                                        <td>
+                                            <div class="fw-bold">@item.Name</div>
+                                            <div class="text-muted small">@item.Category?.Name</div>
+                                        </td>
+                                        <td>@(item.Price.ToString("N2") + " Br")</td>
+                                        <td>
+                                            @if (item.Stock == 0)
+                                            {
+                                                <span class="badge bg-danger">Out</span>
+                                            }
+                                            else if (item.Stock <= 5)
+                                            {
+                                                <span class="badge bg-warning text-dark">@item.Stock (Low)</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="text-success">@item.Stock</span>
+                                            }
+                                        </td>
+                                        <td>
+                                            <div class="d-flex gap-2">
+                                                <form asp-action="AddToCart" method="post" class="d-inline-flex align-items-center">
+                                                    @Html.AntiForgeryToken()
+                                                    <input type="hidden" name="productId" value="@item.ProductId" />
+                                                    <input type="number" name="quantity" value="1" min="1" class="form-control form-control-sm" style="width:80px" />
+                                                    <button class="btn btn-success btn-sm" style="font-size:15px; width:100px">Add</button>
+                                                </form>
+                                                
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Cart</h5>
+
+                    <div class="table-responsive">
+                        <table class="table table-borderless table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Qty</th>
+                                    <th class="text-end">Total (Br)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.Cart != null && Model.Cart.Count > 0)
+                                {
+                                    foreach (var item in Model.Cart)
+                                    {
+                                        <tr>
+                                            <td class="align-middle">@item.ProductName</td>
+                                            <td class="align-middle">
+                                                <div class="d-flex flex-column">
+                                                    @* <form asp-action="UpdateCart" method="post" class="d-flex align-items-center mb-1">
+                                                        @Html.AntiForgeryToken()
+                                                        <input type="hidden" name="productId" value="@item.ProductId" />
+                                                        <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control form-control-sm me-2" style="width:80px" />
+                                                        <button class="btn btn-link p-0" title="Update quantity" aria-label="Update quantity">
+                                                            <i class="bi bi-check-lg text-success"></i>
+                                                        </button>
+                                                    </form> *@
+
+                                                    <form asp-action="RemoveFromCart" method="post" class="d-inline" onsubmit="return confirm('Remove this item from cart?');">
+                                                        @Html.AntiForgeryToken()
+                                                        <input type="hidden" name="productId" value="@item.ProductId" />
+                                                        <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control form-control-sm me-2" style="width:80px" />
+                                                        <input type="hidden" name="productId" value="@item.ProductId" />
+                                                        <button class="btn btn-link text-danger p-0" title="Remove item" aria-label="Remove item">
+                                                            <i class="bi bi-trash"></i>
+                                                        </button>
+                                                    </form>
+                                                </div>
+                                            </td>
+                                            <td class="text-end align-middle">@((item.Total).ToString("N2") + " Br")</td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr><td colspan="3" class="text-center text-muted">Cart is empty</td></tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <hr />
+
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="text-muted">Total</div>
+                        <div class="fs-5 fw-bold text-success">@((Model.TotalAmount).ToString("N2") + " Br")</div>
+                    </div>
+
+                    <form asp-action="Checkout" method="post">
+                        @Html.AntiForgeryToken()
+                        <button class="btn btn-primary w-100">Checkout</button>
+                    </form>
+
+                    <div class="mt-3 d-flex gap-2">
+                        <a href="/Cashier/Transactions" class="btn btn-outline-secondary w-50">History</a>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

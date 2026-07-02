@@ -1,0 +1,54 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model List<managementSystem.Models.ViewModels.UserWithRolesViewModel>
+
+<div class="container mt-4">
+
+    <h2>👥 Users Management</h2>
+
+    <div class="mb-3">
+        <a asp-action="CreateUser" class="btn btn-success">+ Create User</a>
+    </div>
+
+    <table class="table table-bordered table-striped mt-3">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Email</th>
+                <th>Username</th>
+                <th>Roles</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <td>@user.Email</td>
+                    <td>@user.UserName</td>
+                    <td>
+                        @string.Join(", ", user.Roles)
+                    </td>
+                    <td>
+
+                        <form method="post" asp-action="MakeAdmin" style="display:inline;">
+                            <input type="hidden" name="userId" value="@user.Id" />
+                            <button class="btn btn-sm btn-success">Admin</button>
+                        </form>
+
+                        <form method="post" asp-action="MakeUser" style="display:inline;">
+                            <input type="hidden" name="userId" value="@user.Id" />
+                            <button class="btn btn-sm btn-warning">User</button>
+                        </form>
+
+                    </td>
+                </tr>
+            }
+        </tbody>
+
+    </table>
+
+</div>

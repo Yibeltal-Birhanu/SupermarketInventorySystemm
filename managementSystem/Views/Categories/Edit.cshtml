@@ -1,0 +1,30 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model managementSystem.Models.Category
+
+<div class="container mt-4">
+
+    <h2>✏️ Edit Category</h2>
+
+    <form asp-action="Edit" method="post" class="mt-3">
+
+        <input type="hidden" asp-for="CategoryId" />
+
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Description</label>
+            <input asp-for="Description" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Update</button>
+        <a href="/Categories" class="btn btn-secondary">Cancel</a>
+
+    </form>
+
+</div>

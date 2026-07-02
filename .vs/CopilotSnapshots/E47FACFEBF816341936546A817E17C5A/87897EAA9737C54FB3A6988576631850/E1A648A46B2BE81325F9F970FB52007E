@@ -1,0 +1,34 @@
+﻿using managementSystem.Data;
+using managementSystem.Models.ViewModels;
+using Microsoft.AspNetCore.Mvc;
+using System.Text.Json;
+
+namespace managementSystem.Controllers
+{
+    public class CashierController : Controller
+    {
+        private readonly ApplicationDbContext _context;
+
+        public CashierController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        // PAGE
+        public IActionResult Sell()
+        {
+            var model = new CashierSellViewModel
+            {
+                Products = _context.Products.ToList()
+            };
+
+            return View(model);
+        }
+
+        // TEST ACTION FIRST (IMPORTANT)
+        public IActionResult AddToCart(int productId)
+        {
+            return Content("ACTION WORKS"); // TEST ONLY
+        }
+    }
+}

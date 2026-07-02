@@ -1,0 +1,98 @@
+﻿@model managementSystem.Models.ViewModels.CashierSellViewModel
+
+@{
+    Layout = "_CashierLayout";
+}
+<h2>🛒 Cashier POS System</h2>
+
+<hr />
+
+<div class="row">
+
+    <!-- ================= PRODUCTS ================= -->
+    <div class="col-md-7">
+
+        <h4>Products</h4>
+
+        <table class="table table-bordered table-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model.Products)
+                {
+                    <tr>
+                        <td>@item.Name</td>
+                        <td>@item.Price</td>
+                        <td>@item.Stock</td>
+                        <td>
+                            <a class="btn btn-success btn-sm"
+                               href="/Cashier/AddToCart?productId=@item.ProductId">
+                                ➕ Add
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- ================= CART ================= -->
+    <div class="col-md-5">
+
+        <h4>🧾 Cart</h4>
+
+        <table class="table table-striped table-sm">
+            <thead class="table-dark">
+                <tr>
+                    <th>Product</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Cart != null && Model.Cart.Count > 0)
+                {
+                    foreach (var item in Model.Cart)
+                    {
+                        <tr>
+                            <td>@item.ProductName</td>
+                            <td>@item.Quantity</td>
+                            <td>@item.Price</td>
+                            <td>@item.Total</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">
+                            Cart is empty
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <hr />
+
+        <h4 class="text-end">
+            Total: <span class="text-success">@Model.TotalAmount</span>
+        </h4>
+
+        <button class="btn btn-primary w-100">
+            💳 Checkout
+        </button>
+
+    </div>
+
+</div>
